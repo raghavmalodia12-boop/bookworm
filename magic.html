@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magic Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Book<span>worm</span></a>
+  <nav>
+    <a class="" href="index.html">Home</a>
+    <a class="" href="about.html">About</a>
+    <a class="" href="books.html">Books</a>
+    <a class="active" href="genre.html">Genres</a>
+    <a class="" href="cart.html">Cart</a>
+    <button id="modeBtn" class="modeBtn" aria-label="change theme"></button>
+  </nav>
+</header>
+
+<section>
+  <h1 class="section-title">Magic Books</h1>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">Harry Potter and the Philosopher's Stone</div>
+          <h3>Harry Potter and the Philosopher's Stone</h3>
+          <p>The first Harry Potter book with magic, friendship, and Hogwarts.</p>
+          <p class="price"><del>₹999</del><strong>₹699</strong></p>
+          <button class="btn" onclick="addToCart('Harry Potter and the Philosopher's Stone','₹699')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Harry Potter and the Chamber of Secrets</div>
+          <h3>Harry Potter and the Chamber of Secrets</h3>
+          <p>A magical mystery inside Hogwarts school.</p>
+          <p class="price"><del>₹999</del><strong>₹699</strong></p>
+          <button class="btn" onclick="addToCart('Harry Potter and the Chamber of Secrets','₹699')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Wings of Fire: The Dragonet Prophecy</div>
+          <h3>Wings of Fire: The Dragonet Prophecy</h3>
+          <p>A dragon fantasy story full of secrets and courage.</p>
+          <p class="price"><del>₹799</del><strong>₹499</strong></p>
+          <button class="btn" onclick="addToCart('Wings of Fire: The Dragonet Prophecy','₹499')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Chronicles of Narnia</div>
+          <h3>The Chronicles of Narnia</h3>
+          <p>A classic fantasy book with a magical world.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('The Chronicles of Narnia','₹449')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+<footer>
+  <h2>Bookworm</h2>
+  <p>Name: Raghav Malodia12</p>
+  <p>Email: raghavmalodia12@gmail.com | Phone: +91 98765 43210</p>
+  <p>Address: Gurgaon 67 Nagar, Shop Number 67</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non-Fiction Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Book<span>worm</span></a>
+  <nav>
+    <a class="" href="index.html">Home</a>
+    <a class="" href="about.html">About</a>
+    <a class="" href="books.html">Books</a>
+    <a class="active" href="genre.html">Genres</a>
+    <a class="" href="cart.html">Cart</a>
+    <button id="modeBtn" class="modeBtn" aria-label="change theme"></button>
+  </nav>
+</header>
+
+<section>
+  <h1 class="section-title">Non-Fiction Books</h1>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">Atomic Habits</div>
+          <h3>Atomic Habits</h3>
+          <p>Learn how small habits can create big changes.</p>
+          <p class="price"><del>₹699</del><strong>₹399</strong></p>
+          <button class="btn" onclick="addToCart('Atomic Habits','₹399')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Ikigai</div>
+          <h3>Ikigai</h3>
+          <p>A book about purpose, happiness, and a better life.</p>
+          <p class="price"><del>₹599</del><strong>₹349</strong></p>
+          <button class="btn" onclick="addToCart('Ikigai','₹349')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Rich Dad Poor Dad</div>
+          <h3>Rich Dad Poor Dad</h3>
+          <p>A popular book about money and financial thinking.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('Rich Dad Poor Dad','₹449')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Psychology of Money</div>
+          <h3>The Psychology of Money</h3>
+          <p>A simple book about money decisions and behavior.</p>
+          <p class="price"><del>₹799</del><strong>₹499</strong></p>
+          <button class="btn" onclick="addToCart('The Psychology of Money','₹499')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+<footer>
+  <h2>Bookworm</h2>
+  <p>Name: Raghav Malodia12</p>
+  <p>Email: raghavmalodia12@gmail.com | Phone: +91 98765 43210</p>
+  <p>Address: Gurgaon 67 Nagar, Shop Number 67</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

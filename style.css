@@ -1,0 +1,40 @@
+
+:root{--bg:#fff;--text:#171421;--muted:#6b6478;--card:#fff;--purple:#7b2cff;--black:#0d0b12;--shadow:0 15px 35px rgba(123,44,255,.18);--line:rgba(123,44,255,.18)}
+body.dark{--bg:#09070f;--text:#f7f4ff;--muted:#c9bee1;--card:#14101f;--shadow:0 15px 40px rgba(183,132,255,.22);--line:rgba(183,132,255,.25)}
+*{box-sizing:border-box} body{margin:0;font-family:Poppins,Arial,sans-serif;background:var(--bg);color:var(--text);transition:.35s;overflow-x:hidden} a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)} body.dark header{background:rgba(9,7,15,.78)}
+.logo{font-size:34px;font-weight:900;color:var(--purple)} .logo span{color:var(--text)} nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap} nav a{font-weight:700;color:var(--muted)} nav a:hover,.active{color:var(--purple)}
+.modeBtn{border:0;background:var(--black);color:white;width:44px;height:44px;border-radius:50%;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow)} body.dark .modeBtn{background:white;color:#111}.icon{width:22px;height:22px}
+.hero{min-height:75vh;padding:90px 7%;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.hero h1{font-size:62px;line-height:1.05;margin:0 0 18px}.hero h1 span,.purple{color:var(--purple)}.hero p{font-size:19px;color:var(--muted);line-height:1.8}
+.btn{display:inline-block;margin:10px 8px 0 0;padding:14px 22px;border-radius:999px;background:var(--purple);color:white;font-weight:800;border:0;cursor:pointer;box-shadow:var(--shadow);transition:.3s}.btn:hover{transform:translateY(-4px) scale(1.03)}.btn.outline{background:transparent;color:var(--purple);border:2px solid var(--purple)}
+.book-stack,.glass{background:linear-gradient(145deg,var(--card),rgba(123,44,255,.12));border:1px solid var(--line);border-radius:35px;padding:34px;box-shadow:var(--shadow)}.big-book{height:95px;border-radius:18px;margin:16px 0;display:flex;align-items:center;padding-left:25px;color:white;font-size:22px;font-weight:900;background:linear-gradient(120deg,#160026,#7b2cff)}
+section{padding:70px 7%}.section-title{text-align:center;font-size:42px;margin:0 0 35px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow);transition:.3s;animation:fadeUp .75s ease both}.card:hover{transform:translateY(-10px);box-shadow:0 0 35px rgba(123,44,255,.42)}.book-card{text-align:center}
+.cover{height:210px;border-radius:20px;display:grid;place-items:center;color:white;font-weight:900;font-size:24px;background:linear-gradient(145deg,#0d0b12,#7b2cff);margin-bottom:18px;text-align:center;padding:15px}.price del{color:var(--muted);margin-right:7px}.price strong{color:var(--purple);font-size:20px}
+.search-wrap{max-width:760px;margin:0 auto 25px}.search-wrap input{width:100%;padding:19px 24px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:17px;outline:none}
+.suggestions{max-width:900px;margin:0 auto 35px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.chip{padding:10px 15px;border-radius:999px;background:rgba(123,44,255,.12);color:var(--purple);font-weight:700;cursor:pointer}.genre{font-size:22px;font-weight:900;text-align:center;padding:38px}
+.cart-row{display:flex;justify-content:space-between;gap:15px;align-items:center;border-bottom:1px solid var(--line);padding:18px 0;flex-wrap:wrap} footer{padding:45px 7%;background:var(--black);color:white;text-align:center;margin-top:40px} footer p{color:#d8d1e8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}.float{animation:float 4s ease-in-out infinite}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:50px}.hero h1{font-size:44px}header{align-items:flex-start;flex-direction:column;gap:14px}}
+
+
+/* Styled Bookworm alert */
+.bookworm-alert{
+  position:fixed;
+  top:24px;
+  right:24px;
+  z-index:9999;
+  background:linear-gradient(145deg,var(--card),rgba(123,44,255,.16));
+  color:var(--text);
+  border:1px solid var(--line);
+  border-left:6px solid var(--purple);
+  border-radius:22px;
+  padding:18px 22px;
+  box-shadow:var(--shadow);
+  max-width:330px;
+  animation:alertSlide .35s ease, alertFade .35s ease 2.4s forwards;
+}
+.bookworm-alert h3{margin:0 0 6px;color:var(--purple);font-size:18px}
+.bookworm-alert p{margin:0;color:var(--muted);font-weight:700}
+@keyframes alertSlide{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes alertFade{to{opacity:0;transform:translateX(40px)}}

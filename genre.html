@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genres</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Book<span>worm</span></a>
+  <nav>
+    <a class="" href="index.html">Home</a>
+    <a class="" href="about.html">About</a>
+    <a class="" href="books.html">Books</a>
+    <a class="active" href="genre.html">Genres</a>
+    <a class="" href="cart.html">Cart</a>
+    <button id="modeBtn" class="modeBtn" aria-label="change theme"></button>
+  </nav>
+</header>
+
+<section>
+  <h1 class="section-title">Genres</h1>
+  <p style="text-align:center;color:var(--muted);font-size:19px">Choose books from Adventure, Magic, Fiction, and Non-Fiction.</p>
+</section>
+
+<section>
+  <h2 class="section-title">Adventure</h2>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">The Lightning Thief</div>
+          <h3>The Lightning Thief</h3>
+          <p>Percy Jackson begins his exciting Greek mythology adventure.</p>
+          <p class="price"><del>₹799</del><strong>₹499</strong></p>
+          <button class="btn" onclick="addToCart('The Lightning Thief','₹499')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Lost Hero</div>
+          <h3>The Lost Hero</h3>
+          <p>A Heroes of Olympus adventure with new heroes and quests.</p>
+          <p class="price"><del>₹899</del><strong>₹599</strong></p>
+          <button class="btn" onclick="addToCart('The Lost Hero','₹599')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Sword of Summer</div>
+          <h3>The Sword of Summer</h3>
+          <p>Magnus Chase starts a thrilling Norse mythology journey.</p>
+          <p class="price"><del>₹799</del><strong>₹549</strong></p>
+          <button class="btn" onclick="addToCart('The Sword of Summer','₹549')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Alex Rider: Stormbreaker</div>
+          <h3>Alex Rider: Stormbreaker</h3>
+          <p>A spy adventure full of action and mystery.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('Alex Rider: Stormbreaker','₹449')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+<section>
+  <h2 class="section-title">Magic</h2>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">Harry Potter and the Philosopher's Stone</div>
+          <h3>Harry Potter and the Philosopher's Stone</h3>
+          <p>The first Harry Potter book with magic, friendship, and Hogwarts.</p>
+          <p class="price"><del>₹999</del><strong>₹699</strong></p>
+          <button class="btn" onclick="addToCart('Harry Potter and the Philosopher's Stone','₹699')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Harry Potter and the Chamber of Secrets</div>
+          <h3>Harry Potter and the Chamber of Secrets</h3>
+          <p>A magical mystery inside Hogwarts school.</p>
+          <p class="price"><del>₹999</del><strong>₹699</strong></p>
+          <button class="btn" onclick="addToCart('Harry Potter and the Chamber of Secrets','₹699')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Wings of Fire: The Dragonet Prophecy</div>
+          <h3>Wings of Fire: The Dragonet Prophecy</h3>
+          <p>A dragon fantasy story full of secrets and courage.</p>
+          <p class="price"><del>₹799</del><strong>₹499</strong></p>
+          <button class="btn" onclick="addToCart('Wings of Fire: The Dragonet Prophecy','₹499')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Chronicles of Narnia</div>
+          <h3>The Chronicles of Narnia</h3>
+          <p>A classic fantasy book with a magical world.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('The Chronicles of Narnia','₹449')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+<section>
+  <h2 class="section-title">Fiction</h2>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">The Hunger Games</div>
+          <h3>The Hunger Games</h3>
+          <p>A powerful story about courage, survival, and choices.</p>
+          <p class="price"><del>₹899</del><strong>₹599</strong></p>
+          <button class="btn" onclick="addToCart('The Hunger Games','₹599')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Wonder</div>
+          <h3>Wonder</h3>
+          <p>A heart-touching school story about kindness and confidence.</p>
+          <p class="price"><del>₹599</del><strong>₹399</strong></p>
+          <button class="btn" onclick="addToCart('Wonder','₹399')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Book Thief</div>
+          <h3>The Book Thief</h3>
+          <p>A famous fiction book with a strong emotional story.</p>
+          <p class="price"><del>₹799</del><strong>₹549</strong></p>
+          <button class="btn" onclick="addToCart('The Book Thief','₹549')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Giver</div>
+          <h3>The Giver</h3>
+          <p>A thoughtful fiction book about society and choices.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('The Giver','₹449')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+<section>
+  <h2 class="section-title">Non-Fiction</h2>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">Atomic Habits</div>
+          <h3>Atomic Habits</h3>
+          <p>Learn how small habits can create big changes.</p>
+          <p class="price"><del>₹699</del><strong>₹399</strong></p>
+          <button class="btn" onclick="addToCart('Atomic Habits','₹399')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Ikigai</div>
+          <h3>Ikigai</h3>
+          <p>A book about purpose, happiness, and a better life.</p>
+          <p class="price"><del>₹599</del><strong>₹349</strong></p>
+          <button class="btn" onclick="addToCart('Ikigai','₹349')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Rich Dad Poor Dad</div>
+          <h3>Rich Dad Poor Dad</h3>
+          <p>A popular book about money and financial thinking.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('Rich Dad Poor Dad','₹449')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Psychology of Money</div>
+          <h3>The Psychology of Money</h3>
+          <p>A simple book about money decisions and behavior.</p>
+          <p class="price"><del>₹799</del><strong>₹499</strong></p>
+          <button class="btn" onclick="addToCart('The Psychology of Money','₹499')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+
+<footer>
+  <h2>Bookworm</h2>
+  <p>Name: Raghav Malodia12</p>
+  <p>Email: raghavmalodia12@gmail.com | Phone: +91 98765 43210</p>
+  <p>Address: Gurgaon 67 Nagar, Shop Number 67</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

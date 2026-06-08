@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiction Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Book<span>worm</span></a>
+  <nav>
+    <a class="" href="index.html">Home</a>
+    <a class="" href="about.html">About</a>
+    <a class="" href="books.html">Books</a>
+    <a class="active" href="genre.html">Genres</a>
+    <a class="" href="cart.html">Cart</a>
+    <button id="modeBtn" class="modeBtn" aria-label="change theme"></button>
+  </nav>
+</header>
+
+<section>
+  <h1 class="section-title">Fiction Books</h1>
+  <div class="grid">
+        <div class="card book-card">
+          <div class="cover">The Hunger Games</div>
+          <h3>The Hunger Games</h3>
+          <p>A powerful story about courage, survival, and choices.</p>
+          <p class="price"><del>₹899</del><strong>₹599</strong></p>
+          <button class="btn" onclick="addToCart('The Hunger Games','₹599')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">Wonder</div>
+          <h3>Wonder</h3>
+          <p>A heart-touching school story about kindness and confidence.</p>
+          <p class="price"><del>₹599</del><strong>₹399</strong></p>
+          <button class="btn" onclick="addToCart('Wonder','₹399')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Book Thief</div>
+          <h3>The Book Thief</h3>
+          <p>A famous fiction book with a strong emotional story.</p>
+          <p class="price"><del>₹799</del><strong>₹549</strong></p>
+          <button class="btn" onclick="addToCart('The Book Thief','₹549')">Add to Cart</button>
+        </div>
+        
+        <div class="card book-card">
+          <div class="cover">The Giver</div>
+          <h3>The Giver</h3>
+          <p>A thoughtful fiction book about society and choices.</p>
+          <p class="price"><del>₹699</del><strong>₹449</strong></p>
+          <button class="btn" onclick="addToCart('The Giver','₹449')">Add to Cart</button>
+        </div>
+        </div>
+</section>
+
+<footer>
+  <h2>Bookworm</h2>
+  <p>Name: Raghav Malodia12</p>
+  <p>Email: raghavmalodia12@gmail.com | Phone: +91 98765 43210</p>
+  <p>Address: Gurgaon 67 Nagar, Shop Number 67</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
